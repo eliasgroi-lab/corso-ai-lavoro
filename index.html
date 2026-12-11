@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Come cercare lavoro con l'IA — Kit d'aula CDMSI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER ISTITUZIONALE CDMSI -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <img
+          src="assets/CM_logo-uff.png"
+          alt="Logo Città dei mestieri della Svizzera italiana"
+          class="brand-logo"
+        >
+        <div class="brand-text">
+          <p class="brand-kicker" id="course-institution">Città dei mestieri della Svizzera italiana</p>
+          <h1 class="site-title" id="course-title">Come cercare lavoro con l'Intelligenza Artificiale</h1>
+          <p class="site-subtitle" id="course-subtitle">Kit interattivo di prompt per l'aula — copia, personalizza e verifica con spirito critico.</p>
+        </div>
+      </div>
+
+      <div class="header-actions no-print">
+        <button type="button" class="btn btn-outline" id="btn-download-txt">
+          Scarica kit (.txt)
+        </button>
+        <button type="button" class="btn btn-outline" id="btn-print">
+          Stampa scheda
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+
+    <!-- BANNER PRIVACY (SEMPRE VISIBILE) -->
+    <section class="privacy-banner" aria-label="Avviso sulla privacy">
+      <div class="privacy-icon" aria-hidden="true">!</div>
+      <p id="privacy-text">
+        Regola d'oro Privacy: prima di caricare o incollare il tuo CV in un'IA, rimuovi sempre nome, cognome, indirizzo, telefono, email e data di nascita.
+      </p>
+    </section>
+
+    <!-- BARRA PERSONALIZZAZIONE RUOLO (FACOLTATIVA) -->
+    <section class="role-bar no-print" aria-label="Personalizzazione ruolo lavorativo">
+      <label for="role-input" class="role-label">
+        <strong>Personalizza i prompt (facoltativo):</strong> quale ruolo lavorativo stai cercando?
+      </label>
+      <div class="role-input-group">
+        <input
+          type="text"
+          id="role-input"
+          class="role-input"
+          placeholder="Es. Impiegato di commercio, Tecnico manutentore, Venditore..."
+          autocomplete="off"
+        >
+        <button type="button" class="btn btn-ghost" id="role-clear-btn" aria-label="Cancella ruolo">
+          Pulisci
+        </button>
+      </div>
+      <p class="role-hint">Scrivendolo qui, il ruolo verrà inserito automaticamente nei prompt del Blocco 3 prima di copiarli.</p>
+    </section>
+
+    <!-- NAVIGAZIONE A 4 BLOCCHI -->
+    <nav class="step-nav no-print" aria-label="Fasi del corso" id="step-nav">
+      <!-- Popolato da js/app.js -->
+    </nav>
+
+    <!-- CONTENITORE PRINCIPALE DEI BLOCCHI PROMPT -->
+    <div id="blocks-container" class="blocks-container">
+      <!-- Popolato da js/app.js -->
+    </div>
+
+    <!-- NAVIGAZIONE PRECEDENTE / SUCCESSIVO -->
+    <div class="step-footer-nav no-print" id="step-footer-nav">
+      <button type="button" class="btn btn-outline" id="btn-prev-step">
+        &larr; Blocco precedente
+      </button>
+      <span class="step-counter" id="step-counter">Blocco 1 di 4</span>
+      <button type="button" class="btn btn-primary" id="btn-next-step">
+        Blocco successivo &rarr;
+      </button>
+    </div>
+
+    <!-- CASSETTO PIANO B: ANNUNCI CAMPIONE TICINESI -->
+    <section class="sample-ads-section no-print" aria-label="Annunci di esempio per le esercitazioni">
+      <details class="sample-ads-drawer" id="sample-ads-drawer">
+        <summary class="sample-ads-summary">
+          <div>
+            <strong>Piano B — Non hai un annuncio con te?</strong>
+            <span class="summary-sub">Apri qui per copiare uno dei 3 annunci d'esempio del mercato ticinese</span>
+          </div>
+          <span class="summary-chevron" aria-hidden="true">&#9662;</span>
+        </summary>
+        <div class="sample-ads-grid" id="sample-ads-container">
+          <!-- Popolato da js/app.js -->
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+  <!-- FOOTER DISCRETO -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Città dei mestieri della Svizzera italiana (CDMSI) — Materiale didattico per il corso di ricerca lavoro con l'IA.</p>
+      <p class="footer-note">Strumento 100% locale: nessun dato personale viene registrato o salvato sul dispositivo.</p>
+    </div>
+  </footer>
+
+  <!-- NOTIFICA TOAST ACCESSIBILE -->
+  <div id="toast-notification" class="toast no-print" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- SCRIPT STATICI IN ORDINE (COMPATIBILI CON GITHUB PAGES E DOPPIO CLIC LOCALE) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/export.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
